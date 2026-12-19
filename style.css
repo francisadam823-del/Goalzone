@@ -1,0 +1,204 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #071629;
+    color: white;
+}
+
+/* HEADER */
+
+header {
+    background-color: #0b2038;
+    text-align: center;
+    padding: 30px;
+    border-bottom: 2px solid #6cbee8;
+}
+
+header h1 {
+    font-size: 36px;
+    margin: 0;
+    letter-spacing: 2px;
+}
+
+header h1 span {
+    color: #6cbee8;
+}
+
+header p {
+    color: #6cbee8;
+    letter-spacing: 3px;
+    font-size: 12px;
+}
+
+/* NAVIGATION */
+
+nav {
+    background-color: #102b49;
+    text-align: center;
+    padding: 18px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 15px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #6cbee8;
+}
+
+/* MAIN SECTION */
+
+main {
+    width: 90%;
+    max-width: 1100px;
+    margin: 30px auto;
+}
+
+/* HERO SECTION */
+
+.hero {
+    background: linear-gradient(135deg, #123b60, #087bb5);
+    padding: 55px 30px;
+    text-align: center;
+    border-radius: 15px;
+}
+
+.hero h2 {
+    font-size: 36px;
+    margin: 15px 0;
+}
+
+.hero p {
+    line-height: 1.7;
+}
+
+.tag {
+    color: #bdeaff;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+/* BUTTON */
+
+.button, button {
+    display: inline-block;
+    background-color: #6cbee8;
+    color: #071629;
+    padding: 13px 22px;
+    border: none;
+    border-radius: 7px;
+    text-decoration: none;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 15px;
+}
+
+.button:hover, button:hover {
+    background-color: white;
+}
+
+/* CONTENT SECTIONS */
+
+.section {
+    background-color: #102b49;
+    padding: 30px;
+    margin-top: 25px;
+    border-radius: 12px;
+}
+
+.section h2 {
+    color: #6cbee8;
+    margin-top: 0;
+}
+
+.section p {
+    line-height: 1.7;
+}
+
+/* CLUB AND COMPETITION CARDS */
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 18px;
+    margin-top: 20px;
+}
+
+.card {
+    background-color: #173d61;
+    padding: 22px;
+    border-radius: 10px;
+    border-left: 4px solid #6cbee8;
+}
+
+.card h3 {
+    color: #6cbee8;
+}
+
+.card:hover {
+    background-color: #20547e;
+}
+
+/* NEWS CARDS */
+
+.news-card {
+    background-color: #173d61;
+    padding: 20px;
+    margin: 15px 0;
+    border-radius: 10px;
+}
+
+.news-card h3 {
+    color: #6cbee8;
+}
+
+/* FOOTER */
+
+footer {
+    background-color: #0b2038;
+    color: #bdeaff;
+    text-align: center;
+    padding: 22px;
+    margin-top: 35px;
+}
+
+/* PHONE SCREEN */
+
+@media (max-width: 600px) {
+
+    header h1 {
+        font-size: 28px;
+    }
+
+    nav a {
+        margin: 7px;
+        font-size: 14px;
+    }
+
+    main {
+        width: 94%;
+    }
+
+    .hero {
+        padding: 35px 18px;
+    }
+
+    .hero h2 {
+        font-size: 27px;
+    }
+
+    .cards {
+        grid-template-columns: 1fr;
+    }
+
+    .section {
+        padding: 22px;
+    }
+}
